@@ -61,18 +61,6 @@ const lucas = {
 
 ---
 
-## ⭐ Projeto em destaque
-
-<div align="center">
-
-<a href="https://github.com/lloirs9/lloirs9">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lloirs9&repo=lloirs9&theme=transparent&title_color=00F5FF&text_color=C9D1D9&icon_color=FF00E5&bg_color=0D1117&border_color=7B2FF7" alt="Projeto em destaque" />
-</a>
-
-</div>
-
----
-
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
