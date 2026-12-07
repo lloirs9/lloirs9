@@ -76,16 +76,6 @@ const lucas = {
 
 ---
 
-## 📈 Gráfico de contribuições
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lloirs9&bg_color=0D1117&color=00F5FF&line=7B2FF7&point=FF00E5&area=true&area_color=7B2FF7&hide_border=true&custom_title=Contribuições%20de%20Lucas" alt="Gráfico de contribuições" width="100%" />
-
-</div>
-
----
-
 ## 🤝 Vamos conversar?
 
 <div align="center">
